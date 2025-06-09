@@ -1,0 +1,6 @@
+[submodule "B0_DRIVER/B0_DRIVER/build/Debug/tinyusb/tinyusb"]
+	path = B0_DRIVER/B0_DRIVER/build/Debug/tinyusb/tinyusb
+	url = https://github.com/hathach/tinyusb.git
+[submodule "B0_DRIVER/B0_DRIVER/Drivers/tinyusb"]
+	path = B0_DRIVER/B0_DRIVER/Drivers/tinyusb
+	url = https://github.com/hathach/tinyusb.git
