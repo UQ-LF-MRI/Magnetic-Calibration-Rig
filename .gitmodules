@@ -4,3 +4,6 @@
 [submodule "B0_DRIVER/B0_DRIVER/Drivers/tinyusb"]
 	path = B0_DRIVER/B0_DRIVER/Drivers/tinyusb
 	url = https://github.com/hathach/tinyusb.git
+[submodule "B0_DRIVER/B0_DRIVER/Unity"]
+	path = B0_DRIVER/B0_DRIVER/Unity
+	url = https://github.com/ThrowTheSwitch/Unity.git
