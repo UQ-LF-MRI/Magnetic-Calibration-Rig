@@ -57,6 +57,29 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define DAC_CS_Pin GPIO_PIN_4
+#define DAC_CS_GPIO_Port GPIOA
+#define SPI_DAC_SCK_Pin GPIO_PIN_5
+#define SPI_DAC_SCK_GPIO_Port GPIOA
+#define SPI_DAC_MISO_Pin GPIO_PIN_6
+#define SPI_DAC_MISO_GPIO_Port GPIOA
+#define SPI_DAC_MOSI_Pin GPIO_PIN_7
+#define SPI_DAC_MOSI_GPIO_Port GPIOA
+#define HV_CTRL_MCU_Pin GPIO_PIN_6
+#define HV_CTRL_MCU_GPIO_Port GPIOC
+#define TEMP_ALERT_Pin GPIO_PIN_7
+#define TEMP_ALERT_GPIO_Port GPIOC
+#define TEMP_ALERT_EXTI_IRQn EXTI9_5_IRQn
+#define USB_DETECT_Pin GPIO_PIN_10
+#define USB_DETECT_GPIO_Port GPIOA
+#define SPI_POT_CS_Pin GPIO_PIN_15
+#define SPI_POT_CS_GPIO_Port GPIOA
+#define SPI_POT_SCK_Pin GPIO_PIN_10
+#define SPI_POT_SCK_GPIO_Port GPIOC
+#define SPI_POT_MISO_Pin GPIO_PIN_11
+#define SPI_POT_MISO_GPIO_Port GPIOC
+#define SPI_POT_MOSI_Pin GPIO_PIN_12
+#define SPI_POT_MOSI_GPIO_Port GPIOC
 
 /* USER CODE BEGIN Private defines */
 

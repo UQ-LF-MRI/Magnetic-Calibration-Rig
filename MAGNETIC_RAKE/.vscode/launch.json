@@ -1,0 +1,70 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "jlinkgdbtarget",
+            "name": "STM32G474 via J-Link (CMake)",
+            "deviceName": "STM32G474RE",
+            "deviceCore": "Cortex-M4",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/firmware",
+            "preLaunchTask": "build-firmware",
+            "executable": "${workspaceFolder}/firmware/build/Debug/firmware.elf",
+            "servertype": "jlink",
+            "serverLaunchTimeout": 5000,
+            "stopAtEntry": true,
+            "launchCompleteCommand": "exec-continue",
+            "miDebuggerPath": "arm-none-eabi-gdb",
+            "miDebuggerArgs": "",
+            "targetArchitecture": "arm",
+            "customLaunchSetupCommands": [
+                {
+                    "description": "Connect to J-Link and halt",
+                    "text": "target extended-remote :2331",
+                    "ignoreFailures": false
+                },
+                {
+                    "description": "Load symbols",
+                    "text": "load",
+                    "ignoreFailures": false
+                },
+                {
+                    "description": "Halt target",
+                    "text": "monitor halt",
+                    "ignoreFailures": false
+                },
+                {
+                    "description": "Reset and run to main",
+                    "text": "monitor reset",
+                    "ignoreFailures": false
+                }
+            ],
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": true
+        },
+        {
+            "type": "gdb",
+            "name": "STM32G474 via J-Link (Attach)",
+            "request": "attach",
+            "cwd": "${workspaceFolder}/firmware",
+            "executable": "${workspaceFolder}/firmware/build/Debug/firmware.elf",
+            "servertype": "jlink",
+            "serverLaunchTimeout": 5000,
+            "miDebuggerPath": "arm-none-eabi-gdb",
+            "targetArchitecture": "arm",
+            "customLaunchSetupCommands": [
+                {
+                    "description": "Connect to J-Link",
+                    "text": "target extended-remote :2331",
+                    "ignoreFailures": false
+                },
+                {
+                    "description": "Load symbols",
+                    "text": "load",
+                    "ignoreFailures": false
+                }
+            ],
+            "showDevDebugOutput": false
+        }
+    ]
+}

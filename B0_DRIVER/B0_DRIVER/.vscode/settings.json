@@ -4,6 +4,32 @@
         "usbd_desc.h": "c",
         "usbd_cdc.h": "c",
         "usbd_cdc_if.h": "c",
-        "tusb.h": "c"
-    }
+        "tusb.h": "c",
+        "cstdlib": "c",
+        "stm32g4xx_hal.h": "c",
+        "cstdint": "c",
+        "stdint-gcc.h": "c",
+        "stdfloat": "cpp",
+        "cli.h": "c",
+        "compare": "cpp",
+        "temp_sense.h": "c",
+        "stm32g4xx_hal_i2c.h": "c",
+        "stm32g4xx_hal_def.h": "c",
+        "stm32_hal_legacy.h": "c",
+        "stm32g4xx.h": "c",
+        "stm32g474xx.h": "c"
+    },
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ],
+    "cmake.preferredGenerators": [
+        "Ninja"
+    ],
+    "stm32cube-ide-clangd.path": "cube",
+    "stm32cube-ide-clangd.arguments": [
+        "starm-clangd",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/13.3.1+st.9/bin/arm-none-eabi-gcc.exe",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/13.3.1+st.9/bin/arm-none-eabi-g++.exe"
+    ]
 }

@@ -22,7 +22,6 @@
 #include "usbd_cdc_if.h"
 
 /* USER CODE BEGIN INCLUDE */
-#include "cli.h" // Include the CLI header for command line interface functionality
 
 /* USER CODE END INCLUDE */
 

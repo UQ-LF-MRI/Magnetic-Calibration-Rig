@@ -41,6 +41,8 @@ add_executable(${CMAKE_PROJECT_NAME})
 add_subdirectory(cmake/stm32cubemx)
 add_subdirectory(cmake/libraries)
 
+#Add the testing library
+add_subdirectory(Unity/)
 
 # Link directories setup
 target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
@@ -55,6 +57,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined include paths
+    ${CMAKE_SOURCE_DIR}/Core/Temp/Inc
+    ${CMAKE_SOURCE_DIR}/Cor/DAC/
 )
 
 # Add project symbols (macros)
@@ -62,10 +66,17 @@ target_compile_definitions(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined symbols
 )
 
+
 # Add linked libraries
 target_link_libraries(${CMAKE_PROJECT_NAME}
     stm32cubemx
-
     # Add user defined libraries
     usr_lib
+    unity
 )
+
+
+
+# Testing
+# include(CTest)
+# add_subdirectory(tests)
